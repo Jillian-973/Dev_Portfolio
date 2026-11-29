@@ -39,14 +39,6 @@ const STACKS = {
 
 // Données des projets
 const projectsData = {
-  1: {
-    image: "img/chronoquest.png",
-    title: "Chronoquest",
-    description:
-      "Projet de partiel : conception d'un site web en HTML, CSS et JavaScript sur un sujet donné (toutes les infos sont présentes sur le site). C'est le premier site \"complet\" que j'ai pu réaliser, j'ai pu m'entrainer à faire du responsive et à faire des animations en CSS et JavaScript, ainsi qu'un carrousel.",
-    link: "https://jillian-973.github.io/Chrono_quest/",
-    stack: ["html5", "css3", "javascript", "github"],
-  },
   2: {
     image: "img/melon.png",
     title: "JetGun",
