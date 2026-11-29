@@ -78,7 +78,7 @@ const projectsData = {
       "Jeu de mémoire réalisé en cours avec PHP. Memory Game est un jeu de plateau web classique où les joueurs doivent mémoriser et retrouver des paires de cartes identiques. Chaque session est entièrement gérée en PHP avec les sessions natives du serveur.",
     challenge:
       "Premiere utilisation de PHP et des sessions pour gérer l'état du jeu côté serveur.",
-      link: "https://memory-game-ps71.onrender.com/start.php",
+    link: "https://memory-game-ps71.onrender.com/start.php",
     stack: ["php", "github"],
   },
   6: {
@@ -86,6 +86,8 @@ const projectsData = {
     title: "Météo France",
     description:
       "Site météorologique utilisant une API pour récupérer les données météo en fonction de la ville entrée par l'utilisateur, afin de s'entrainer au JavaScript et à l'utilisation d'API.",
+    challenge:
+      "Première utilisation d'une API pour récupérer des données en JavaScript et les afficher dynamiquement sur la page.",
     link: "https://jillian-973.github.io/Meteo_France/",
     stack: ["html5", "css3", "javascript", "github"],
   },
@@ -103,7 +105,16 @@ const projectsData = {
     description:
       "Application de gestion de notes de frais réalisée en cours avec Node.js, Express et MongoDB. J'ai pu m'entrainer à créer une application full-stack avec une base de données NoSQL et à gérer les routes et les requêtes HTTP, tout en utilisant un nouvel outil : Puppeteer.",
     link: "https://github.com/Jillian-973/Note-de-frais-",
-    stack: ["html5", "css3", "ejs", "nodejs", "express", "puppeteer", "mongodb", "github"],
+    stack: [
+      "html5",
+      "css3",
+      "ejs",
+      "nodejs",
+      "express",
+      "puppeteer",
+      "mongodb",
+      "github",
+    ],
   },
   9: {
     image: "img/invoice-generator.png",
@@ -118,8 +129,7 @@ const projectsData = {
     title: "Mésotès",
     description:
       "Site de centralisation des activités destinées à aider des apprenants à valider leur certification RS6891. Réalisé lors d'un stage pour un formateur en IA, avec Vue.js et Tailwind CSS.",
-    challenge:
-      "Première expérience avec Vue.js et création d'un chatbot.",
+    challenge: "Première expérience avec Vue.js et création d'un chatbot.",
     link: "https://mesotes.fr/",
     stack: ["vue", "tailwindcss", "javascript", "github"],
   },
@@ -131,7 +141,16 @@ const projectsData = {
     challenge:
       "Connecter et exploiter l'API Calendly, avec une première expérience en TypeScript et Nuxt.",
     link: "https://l-etabli-nu.vercel.app/",
-    stack: ["nuxt", "vue", "typescript", "vercel", "tailwindcss", "nuxtui", "calendly", "github"],
+    stack: [
+      "nuxt",
+      "vue",
+      "typescript",
+      "vercel",
+      "tailwindcss",
+      "nuxtui",
+      "calendly",
+      "github",
+    ],
   },
 };
 
@@ -152,7 +171,10 @@ const navMenu = document.getElementById("navMenu");
 function setMenu(open) {
   navMenu.classList.toggle("active", open);
   hamburger.setAttribute("aria-expanded", String(open));
-  hamburger.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+  hamburger.setAttribute(
+    "aria-label",
+    open ? "Fermer le menu" : "Ouvrir le menu",
+  );
 }
 
 hamburger.addEventListener("click", () => {
@@ -182,12 +204,12 @@ const revealObserver = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.15 }
+  { threshold: 0.15 },
 );
 
 document
   .querySelectorAll(
-    ".skills-row, .project-card, .exp-card, .edu-item, .apropos-content"
+    ".skills-row, .project-card, .exp-card, .edu-item, .apropos-content",
   )
   .forEach((el) => {
     el.classList.add("reveal");
@@ -382,7 +404,7 @@ document.addEventListener("DOMContentLoaded", () => {
     card.setAttribute("tabindex", "0");
     card.setAttribute(
       "aria-label",
-      "Voir le projet " + (title ? title.textContent.trim() : "")
+      "Voir le projet " + (title ? title.textContent.trim() : ""),
     );
     const open = () => openProjectPopup(id);
     card.addEventListener("click", open);
@@ -464,7 +486,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function () {
       scrollY = window.scrollY || window.pageYOffset || 0;
     },
-    { passive: true }
+    { passive: true },
   );
 
   const clock = new THREE.Clock();
@@ -488,7 +510,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const bx = basePos[ix];
       const by = basePos[ix + 1];
       const bz = basePos[ix + 2];
-      const wobble = 0.5 + 0.5 * Math.sin(t * 9 + bx * 2.1 + by * 3.3 + bz * 1.7);
+      const wobble =
+        0.5 + 0.5 * Math.sin(t * 9 + bx * 2.1 + by * 3.3 + bz * 1.7);
       const factor = 1 + (amp * wobble) / RADIUS;
       posAttr.array[ix] = bx * factor;
       posAttr.array[ix + 1] = by * factor;
